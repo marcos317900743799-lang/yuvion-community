@@ -1,0 +1,23 @@
+/* YUVION Digital Garden — five daily activity entries cultivate a three-flower bouquet. */
+.garden-page .garden-hero{position:relative;isolation:isolate}
+.garden-page .garden-hero-inner{position:relative;z-index:3}
+.garden-page .ux-garden-growth{position:absolute;z-index:2;left:50%;top:17%;bottom:22%;width:min(1240px,88vw);transform:translateX(-50%);pointer-events:none;overflow:visible}
+.ux-garden-growth-blooms{position:absolute;inset:0}
+.ux-garden-bloom{position:absolute;left:var(--bloom-x);bottom:var(--bloom-bottom,0%);width:var(--bloom-width);height:var(--bloom-height,100%);transform:translateX(-50%);display:flex;align-items:flex-end;justify-content:center;z-index:var(--bloom-order,1);opacity:1;transition:left .75s cubic-bezier(.2,.8,.2,1),width .75s ease,opacity .7s ease}
+.ux-garden-bloom img{display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 0 17px rgba(139,224,255,.25));mix-blend-mode:screen}
+.ux-garden-bloom.is-archived{opacity:.18;filter:saturate(.65)}
+.ux-garden-bloom.is-current.is-side img{filter:drop-shadow(0 0 16px rgba(139,224,255,.28)) drop-shadow(0 0 24px rgba(208,170,255,.12))}
+.ux-garden-bloom.is-current.is-center img{filter:drop-shadow(0 0 26px rgba(255,224,150,.36)) drop-shadow(0 0 42px rgba(208,170,255,.24))}
+.ux-garden-bloom.is-growing{animation:ux-garden-bloom-arrive 1.05s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--bloom-delay,0s)}
+.ux-garden-bloom.is-growing img{filter:drop-shadow(0 0 24px rgba(149,229,255,.48)) drop-shadow(0 0 42px rgba(208,170,255,.2))}
+.ux-garden-bloom.is-growing.is-center img{filter:drop-shadow(0 0 34px rgba(255,224,150,.5)) drop-shadow(0 0 52px rgba(208,170,255,.32))}
+.ux-garden-bloom.is-growing::after{content:"";position:absolute;left:50%;bottom:2%;width:42%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,rgba(142,226,255,.2),rgba(142,226,255,0) 68%);animation:ux-garden-ground-pulse 2.4s ease-out infinite}
+.ux-garden-growth-label{position:absolute;right:2%;bottom:1%;display:flex;align-items:center;gap:9px;padding:6px 10px;border:1px solid rgba(183,225,237,.18);background:rgba(5,14,25,.35);color:#bcd5df;font:700 .58rem/1.2 "Segoe UI",sans-serif;letter-spacing:.14em;backdrop-filter:blur(5px)}
+.ux-garden-growth-label strong{color:#ffe276;font-size:.72rem;letter-spacing:.04em}
+.ux-hero-activity-form [data-garden-daily-counter]{color:#d5e5ea}
+.ux-hero-activity-form button:disabled{opacity:.58;cursor:not-allowed;filter:saturate(.55)}
+@keyframes ux-garden-ground-pulse{0%{opacity:.55;transform:translateX(-50%) scale(.55)}100%{opacity:0;transform:translateX(-50%) scale(1.8)}}
+@keyframes ux-garden-bloom-arrive{0%{opacity:0;transform:translateX(-50%) translateY(34px) scale(.9)}100%{opacity:1;transform:translateX(-50%) translateY(0) scale(1)}}
+@media(max-width:900px){.garden-page .ux-garden-growth{top:25%;bottom:25%;width:96vw}.ux-garden-bloom.is-archived{opacity:.14}.ux-garden-growth-label{right:1%;bottom:-1%}}
+@media(max-width:600px){.garden-page .ux-garden-growth{top:29%;bottom:31%;width:100vw}.ux-garden-bloom.is-archived{opacity:.1}.ux-garden-growth-label{right:12px;bottom:-7%;font-size:.52rem}.ux-garden-bloom.is-current.is-side{opacity:.94}}
+@media(prefers-reduced-motion:reduce){.ux-garden-bloom,.ux-garden-bloom img{transition:none}.ux-garden-bloom.is-growing,.ux-garden-bloom.is-growing::after{animation:none}}

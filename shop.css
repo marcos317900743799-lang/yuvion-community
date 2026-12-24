@@ -1,0 +1,83 @@
+.shop-hero{position:relative;overflow:hidden;background:radial-gradient(circle at 76% 28%,#1f3655 0,#0d1b31 31%,#080e1b 68%);padding:128px 0 70px;isolation:isolate}
+.shop-anchor{position:relative;top:-70px;height:0}
+.shop-hero:before,.christmas-section:before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(#fff8 1px,transparent 1.5px),radial-gradient(#fff5 1px,transparent 1.5px);background-size:89px 103px,137px 149px;background-position:16px 8px,58px 80px;opacity:.25}
+.shop-hero-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4%;min-height:610px}
+.shop-kicker,.christmas-kicker{display:block;color:#ffe276;font-size:.78rem;font-weight:700;letter-spacing:.18em}
+.shop-kicker span{color:#fff8}
+.shop-hero-copy{position:relative;z-index:2}
+.shop-hero-copy h1{max-width:680px;margin:26px 0 24px;font-size:clamp(3.4rem,5.4vw,6.1rem);line-height:1.1;letter-spacing:.01em}
+.shop-hero-copy h1 span,.christmas-heading h2 span{color:#ffe276}
+.shop-hero-copy>p{max-width:540px;color:#d0d9e5;font-size:1.08rem}
+.shop-hero-actions{display:flex;align-items:center;gap:26px;margin:32px 0 70px;flex-wrap:wrap}
+.shop-link{color:#fff;border-bottom:1px solid #ffe276;padding:8px 0;font-weight:700;white-space:nowrap}
+.shop-link span{color:#ffe276;margin-left:10px}
+.shop-hero-meta{display:flex;gap:35px;color:#b7c4d4;font-size:.75rem;letter-spacing:.12em}
+.shop-hero-art{position:relative;min-height:620px;overflow:hidden;isolation:isolate}
+.shop-orbit{position:absolute;border:1px solid #ffe27655;border-radius:50%;transform:rotate(-22deg)}
+.shop-orbit-one{width:560px;height:420px;top:95px;left:5%}
+.shop-orbit-two{width:460px;height:530px;top:35px;left:14%;border-color:#d8baff55}
+.shop-orbit-word{position:absolute;top:38px;left:20px;color:#d1d8e4;font-size:.62rem;letter-spacing:.22em}
+.shop-hero-product{position:absolute;width:56%;max-width:340px;aspect-ratio:1;object-fit:cover;border-radius:8px;box-shadow:0 38px 75px #0009;transform:rotate(-16deg)}
+.shop-hero-product-back{top:70px;left:9%;transform:rotate(-17deg);opacity:.9}
+.shop-hero-product-front{top:205px;left:37%;transform:rotate(16deg)}
+.shop-art-caption{position:absolute;right:0;bottom:50px;border-left:2px solid #ffe276;padding-left:15px;font-size:.68rem;letter-spacing:.18em;line-height:1.8;color:#e3e7ef}
+.shop-category-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px}
+.shop-category-card{position:relative;min-height:225px;padding:29px 34px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid #ffffff38;background:linear-gradient(90deg,#111d31e8,#111d3177),url('assets/insole-spectrum.jpg') center/cover;transition:transform .25s,border-color .25s}
+.shop-category-card:hover{transform:translateY(-4px);border-color:#ffe276}
+.shop-category-card span{color:#ffe276;font-size:.72rem;letter-spacing:.16em}
+.shop-category-card strong{font-size:2.2rem;line-height:1.1}
+.shop-category-card small{font-size:.82rem;color:#d7deea}
+.shop-category-card b{position:absolute;right:30px;bottom:24px;color:#ffe276;font-size:1.5rem;font-weight:400}
+.shop-category-holiday{background:linear-gradient(90deg,#101727ed,#1d214976),url('assets/insole-lilac.jpg') center/cover}
+.product-catalogue{padding-top:95px}
+.shop-section-heading{margin-bottom:32px}
+.shop-section-heading h2{margin:12px 0 14px}
+.shop-section-heading p{max-width:620px;color:#c1cbd6}
+.christmas-section{position:relative;isolation:isolate;overflow:hidden;padding:110px 0 100px;background:radial-gradient(circle at 68% 16%,#22324f 0,#111a2b 35%,#080d1a 75%)}
+.christmas-glow{position:absolute;top:-260px;right:-150px;width:800px;height:800px;border:1px solid #ffe27638;border-radius:50%;box-shadow:0 0 0 110px #ffe27608,0 0 0 220px #ffe27605;pointer-events:none}
+.christmas-heading{text-align:center;position:relative;max-width:850px;margin-bottom:66px}
+.christmas-star{display:block;color:#ffe276;font-size:3.2rem;margin:8px 0}
+.christmas-heading h2{font-size:clamp(3.5rem,6vw,7.2rem);margin:15px 0 20px;line-height:1.12}
+.christmas-heading p{color:#cbd4e0;max-width:610px;margin:0 auto 28px}
+.christmas-feature-art{display:grid;grid-template-columns:1.15fr .85fr;min-height:610px;border:1px solid #ffffff2e;background:#101a2d}
+.christmas-feature-visual{position:relative;overflow:hidden;background:radial-gradient(circle at 46% 45%,#53506e,#2c2c48 50%,#141b32 88%);display:flex;align-items:center;justify-content:center}
+.christmas-feature-visual:after{content:"";position:absolute;inset:11%;border:1px solid #ffe27655;border-radius:50%;transform:rotate(-25deg);pointer-events:none}
+.christmas-feature-visual img{width:min(72%,520px);aspect-ratio:1;object-fit:cover;transform:rotate(-12deg);box-shadow:0 30px 80px #0008;z-index:1}
+.visual-corner{position:absolute;z-index:2;color:#ffe276;font-size:.68rem;letter-spacing:.2em}
+.visual-corner-top{top:30px;left:30px}.visual-corner-bottom{bottom:30px;right:30px}
+.christmas-feature-caption{padding:clamp(35px,5vw,85px);display:flex;flex-direction:column;justify-content:center}
+.christmas-feature-caption>span{color:#ffe276;font-size:.75rem;letter-spacing:.18em}
+.christmas-feature-caption h3{font-size:clamp(2.3rem,3.3vw,4.3rem);margin:22px 0}
+.christmas-feature-caption p{color:#cad5e2;max-width:440px}
+.christmas-feature-caption .christmas-availability{border-top:1px solid #ffffff38;margin-top:30px;padding-top:20px;color:#aebdce;font-size:.8rem}
+.holiday-gifts{padding-top:115px}
+.holiday-heading{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:36px}
+.holiday-heading h3{font-size:clamp(2rem,3.2vw,3.5rem);margin:14px 0 0}
+.holiday-heading>p{color:#bdc9d8;max-width:260px;margin:0}
+.holiday-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.holiday-card{border:1px solid #ffffff2b;background:#101b2d;min-width:0}
+.holiday-card-image{position:relative;overflow:hidden;background:#eee8ef}
+.holiday-card-image img{width:100%;aspect-ratio:1.1;object-fit:cover;transition:transform .3s}
+.holiday-card:hover .holiday-card-image img{transform:scale(1.035)}
+.holiday-card-image span{position:absolute;top:18px;left:18px;background:#11192ce8;color:#ffe276;padding:7px 9px;font-size:.62rem;letter-spacing:.12em}
+.holiday-card-body{padding:25px}
+.holiday-card-body small{color:#ffe276;font-size:.73rem}
+.holiday-card-body h4{font-size:1.55rem;margin:10px 0 9px}
+.holiday-card-body p{color:#bdc9d8;font-size:.9rem;min-height:48px}
+.holiday-card-body button{display:flex;align-items:center;justify-content:space-between;width:100%;padding:15px 0 0;border:0;border-top:1px solid #ffffff35;background:transparent;color:#fff;font-size:.86rem;font-weight:700;text-align:left}
+.holiday-card-body button:hover{color:#ffe276}
+.holiday-note{display:grid;grid-template-columns:1fr 1fr;gap:5vw;margin-top:115px;padding-top:50px;border-top:1px solid #ffffff36}
+.holiday-note h3{font-size:clamp(2.1rem,3vw,3.5rem);margin:14px 0}
+.holiday-note p{max-width:470px;color:#bdc9d8}
+.holiday-note-form{display:grid;gap:10px}
+.holiday-note-form label{font-size:.78rem;color:#e7ebf0}
+.holiday-note-form input,.holiday-note-form textarea{border:1px solid #ffffff55;border-radius:2px;background:#101b2d;color:#fff;padding:13px 15px;width:100%}
+.holiday-note-form textarea{min-height:105px;resize:vertical}
+.holiday-note-form .btn{justify-self:start;margin-top:5px}
+.holiday-note-preview{margin-top:15px;padding:25px;background:#ffe7a8;color:#162237;box-shadow:0 16px 45px #0005}
+.holiday-note-preview strong{display:block;font-size:1.2rem;margin-bottom:14px}
+.holiday-note-preview p{white-space:pre-wrap;color:#263345;margin:0 0 18px}
+.holiday-note-preview small{letter-spacing:.14em}
+@media(max-width:950px){.shop-hero-grid{grid-template-columns:1fr 1fr}.shop-hero-art{min-height:500px}.shop-hero-product{width:67%}.shop-hero-product-back{top:80px;left:0}.shop-hero-product-front{top:220px;left:29%}.shop-orbit-one{left:-65px}.shop-orbit-two{left:-25px}}
+@media(max-width:750px){.shop-hero{padding:105px 0 60px}.shop-hero-grid{grid-template-columns:1fr}.shop-hero-copy h1{font-size:clamp(3rem,8vw,5rem)}.shop-hero-actions{margin-bottom:25px}.shop-hero-art{min-height:440px}.shop-hero-product{max-width:270px;width:52%}.shop-hero-product-back{top:35px;left:10%}.shop-hero-product-front{top:135px;left:38%}.shop-category-grid,.christmas-feature-art,.holiday-note{grid-template-columns:1fr}.christmas-feature-visual{min-height:450px}.holiday-grid{grid-template-columns:1fr 1fr}.holiday-heading{display:block}.holiday-heading>p{margin-top:15px;max-width:none}.holiday-note{margin-top:75px}.christmas-section{padding:75px 0}}
+@media(max-width:520px){.shop-hero{padding-top:96px}.shop-hero-copy h1{font-size:clamp(2.8rem,11vw,4rem)}.shop-hero-copy>p{font-size:.95rem}.shop-hero-meta{gap:18px}.shop-hero-art{min-height:350px}.shop-hero-product{width:57%}.shop-hero-product-back{left:2%}.shop-hero-product-front{top:130px;left:37%}.shop-orbit-one{width:320px;height:260px;top:50px;left:0}.shop-orbit-two{width:280px;height:300px;top:15px;left:14%}.shop-art-caption{bottom:10px;font-size:.5rem}.shop-category-card{min-height:185px;padding:22px}.shop-category-card strong{font-size:1.8rem}.christmas-heading h2{font-size:clamp(2.8rem,10vw,4rem)}.christmas-feature-visual{min-height:350px}.christmas-feature-caption{padding:32px}.holiday-gifts{padding-top:75px}.holiday-grid{grid-template-columns:1fr}.holiday-card-image img{aspect-ratio:1.4}.holiday-card-body p{min-height:0}}
